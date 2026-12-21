@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generatedAt": "2026-12-14T13:16:17.988Z",
+    "generatedAt": "2026-12-21T04:48:14.451Z",
     "sources": [
       "openrouter"
     ],
@@ -17,7 +17,7 @@
         "batch": null,
         "contextLength": 1048576,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "claude-opus-5": {
@@ -28,18 +28,18 @@
         "batch": null,
         "contextLength": 1000000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "kimi-k3": {
       "openrouter": {
-        "input": 10.88,
-        "output": 54.38,
-        "cache": 1.09,
+        "input": 1.39,
+        "output": 115.28,
+        "cache": 1.32,
         "batch": null,
         "contextLength": 1048576,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "claude-fable-5": {
@@ -50,7 +50,7 @@
         "batch": null,
         "contextLength": 1000000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "grok-4.3": {
@@ -61,7 +61,7 @@
         "batch": null,
         "contextLength": 1000000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "gpt-5.5-pro": {
@@ -72,18 +72,18 @@
         "batch": null,
         "contextLength": 1050000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "deepseek-v4-pro": {
       "openrouter": {
-        "input": 5.88,
-        "output": 11.26,
+        "input": 6.44,
+        "output": 10.93,
         "cache": 1.45,
         "batch": null,
         "contextLength": 1048576,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "gpt-image-2": {
@@ -94,7 +94,7 @@
         "batch": null,
         "contextLength": 272000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "gpt-5.4": {
@@ -105,7 +105,7 @@
         "batch": null,
         "contextLength": 1050000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "claude-sonnet-4.6": {
@@ -116,7 +116,7 @@
         "batch": null,
         "contextLength": 1000000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "mistral-large-3": {
@@ -127,7 +127,7 @@
         "batch": null,
         "contextLength": 262144,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "claude-haiku-4.5": {
@@ -138,7 +138,7 @@
         "batch": null,
         "contextLength": 200000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "gpt-5": {
@@ -149,7 +149,7 @@
         "batch": null,
         "contextLength": 400000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "sonar-pro": {
@@ -160,7 +160,7 @@
         "batch": null,
         "contextLength": 200000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "gpt-4o-mini": {
@@ -171,7 +171,7 @@
         "batch": null,
         "contextLength": 128000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     },
     "gpt-4o": {
@@ -182,7 +182,7 @@
         "batch": null,
         "contextLength": 128000,
         "source": "auto",
-        "updated": "2026-12-14"
+        "updated": "2026-12-21"
       }
     }
   }
